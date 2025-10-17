@@ -1,0 +1,1 @@
+enum TypeAuth { login, register }

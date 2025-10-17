@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "689510155419",
+    "project_id": "paintertest",
+    "storage_bucket": "paintertest.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:689510155419:android:77f9072cab7dafac8ef23e",
+        "android_client_info": {
+          "package_name": "com.example.painter_test_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjtrgOnOaswYzbEK1y96MRVwOhpHs0Ifc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
